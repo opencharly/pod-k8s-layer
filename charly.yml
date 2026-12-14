@@ -24,8 +24,9 @@ k8s-layer:
                     - python3
                     - iproute
                     - procps-ng
-        port:
-            - 6443
+        provide:
+            endpoint:
+                port-6443: {port: 6443}
         service:
             - name: harness-k8s-fixture
               exec: "/usr/bin/python3 -u /opt/harness-k8s/fake_apiserver.py"

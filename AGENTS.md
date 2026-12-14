@@ -8,7 +8,7 @@ the repo root.
 Canonical files:
 
 - `charly.yml` — the `k8s-layer:` candy entity (description, `require`,
-  `distro`, `port`, `service`, `plan`), including the inline
+  `distro`, `provide`, `service`, `plan`), including the inline
   `fake_apiserver.py` written by a `write:` step.
 - `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — user overview only; never agent guidance.
@@ -51,7 +51,7 @@ when that lands, add the owning skill here.
 - Edit the `k8s-layer:` candy entity in `charly.yml`. The `fake_apiserver.py`
   body lives inline in the `write:` step's `content:`; the routing table there is
   the contract the `kube:` check verb depends on.
-- The `port:` field (`6443`), the `harness-k8s-fixture` service exec, and the
+- The `provide.endpoint` entry (`6443`), the `harness-k8s-fixture` service exec, and the
   fixture's bind address must stay in step.
 - Keep the fixture aligned with the endpoints the `kube:` verb actually probes;
   a fixture that drifts from the verb hides a real integration break.

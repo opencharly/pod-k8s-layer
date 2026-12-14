@@ -41,7 +41,7 @@ charly box validate
 ## Layout
 
 - `charly.yml` — the `k8s-layer:` candy entity (description, `require`,
-  `distro`, `port`, `service`, `plan`), including the inline `fake_apiserver.py`.
+  `distro`, `provide`, `service`, `plan`), including the inline `fake_apiserver.py`.
 - `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
